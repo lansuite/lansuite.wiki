@@ -10,6 +10,7 @@
 * Could include functionality for the hosting organisation
     * Tracking of income and expenses
     * Ticket price calculation based on history
+    * Ticket sale prediction based on history
 # Required Properties
 * Must ensure that all transactions are atomic
 * Must ensure that all transactions are recorded
