@@ -7,6 +7,7 @@ Subpages will be dedicated to the detailed functionality that must, should or co
 * AutoID handling (Barcodes, RFID, NFC, ...)
 * Catering // Foodorder
 * Core and Module API
+* Debugging /Logging / Error Reporting
 * Helpdesk // Ticketing System
 * Messaging / Forum
 * Module (& Module upgrade) handling
