@@ -20,4 +20,8 @@
     * Changes to the payment providers should not require modifications in other modules
 * Should integrate at least handling of wire transfers and cash payment
 * Must have an interface for other modules to trigger an transaction and to check the status
+* Must be able to handle different currencies
+    * Must allow to configure a system-wide currency
+    * Should allow different value separators
+    * Could allow multiple currencies
 
