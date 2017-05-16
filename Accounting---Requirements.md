@@ -1,4 +1,4 @@
-#Required Functionality
+# Required Functionality
 * Must allow transfer of an amount between user and hosting organisation
 ** Payments must be possible for either 
 ** Could allow transfer between users (Could be useful in clans or for a controlled flea-marked during the event)
@@ -10,7 +10,7 @@
 * Could include functionality for the hosting organisation
 ** Tracking of income and expenses
 ** Ticket price calculation based on history
-#Required Properties
+# Required Properties
 * Must ensure that all transactions are atomic
 * Must ensure that all transactions are recorded
 ** Must be able to record a usage reference, so that a transaction can be traced back to e.g. the food / item order
