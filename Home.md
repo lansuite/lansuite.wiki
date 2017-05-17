@@ -4,7 +4,7 @@ _Existing Documentation for Lansuite should be put here_
 # Requirements gathering for development
 Subpages will be dedicated to the detailed functionality that must, should or could be implemented into Lansuite
 * [[Accounting|Accounting - Requirements]]
-* AutoID handling (Barcodes, RFID, NFC, ...)
+* [[AutoID handling (Barcodes, RFID, NFC, ...)|AutoID - Requirements]]
 * Catering // Foodorder
 * Core and Module API
 * Debugging /Logging / Error Reporting
