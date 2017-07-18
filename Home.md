@@ -11,7 +11,7 @@ Subpages will be dedicated to the detailed functionality that must, should or co
 * [[File & Image handling|File & Image handling - Requirements]]
 * Helpdesk // Ticketing System
 * Messaging / Forum
-* Module (& Module upgrade) handling
+* [[Module (& Module upgrade) handling| Module handling - Requirements]]
 * Polls & Feedback
 * Tournament
 * Seating
