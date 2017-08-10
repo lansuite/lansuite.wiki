@@ -17,5 +17,5 @@ Subpages will be dedicated to the detailed functionality that must, should or co
 * Seating
 * Server & Network Management
 * Template Functionality
-* [User management|User management - Requirements]]
+* [[User management|User management - Requirements]]
 
