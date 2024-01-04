@@ -14,8 +14,8 @@
 ## Required Properties
 
 * Timed release (visible from when to when)
-* category 'Internet' / 'Intranet': News are filtered, dependent wether LS is in Web- or LAN- mode.
-* 'Draft' - if News is marked as 'Draft', it's only visible to admins
+* category 'Internet' / 'Intranet'/ 'both(default)': News are filtered, dependent whether LS is in Web- or LAN- mode.
+* ~'Draft' - if News is marked as 'Draft', it's only visible to admins~ New proposal: Set visibility for user level (everyone, User, Admin, Superadmin)
 * Editor changeable
 * Post time editable
 * Either complete removal of Prio/top fields or configurable auto-unset (e.g. only top news for three days)
