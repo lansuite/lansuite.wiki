@@ -15,3 +15,4 @@
 ## Optional functionality
 * Implement prize/award management (pool of awards, assign to specific tournament, show overview what is assigned where)
 * Run auto-schedule / recommendations for timing / mode based on constraints
+* Support for user-managed tournaments (#189)
