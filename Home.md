@@ -16,7 +16,7 @@ Subpages will be dedicated to the detailed functionality that must, should or co
 * [[Module (& Module upgrade) handling| Module handling - Requirements]]
 * [[News | News - Requirements]]
 * Polls & Feedback
-* Tournament
+* [[Tournament |Tournament-requirements]]
 * Seating
 * Server & Network Management
 * Template Functionality
