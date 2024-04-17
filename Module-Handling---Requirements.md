@@ -21,10 +21,13 @@
 * Dependency definition
 
 # Rough implementation idea:
-* Create class for module management
+* Create class for module management. Include functionality for:
+  * State check
+  * Dependency check
+  * Install/Update actions
 * Consolidate existing functionality (mostly from `modules/install`) to class
 * Implement fields & functionality for versioning and dependency management
 * Implement update/install tasks where/when needed
 * Add versioning to dev guidelines (rough idea: Backward-breaking change -> Major version increase, otherwise increase minor version on change requiring update)
-* Add helper functions to users (e.g. mark module for upgrade and notify admins if version in XML is higher than version set in DB)
+* Add helper functions to users (e.g. mark module for upgrade and notify admins if version in XML is higher than version set in DB. Force upgrade if major version increase)
 * Replace existing checks for existence bit-by-bit
